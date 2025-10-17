@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Record Management</title>
+    <style>
+      body {
+        font-family: "Courier New", Courier, monospace;
+        margin: 20;
+        line-height: 1.6;
+      }
+      .error {
+        color: red;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Enter the student details</h1>
+    <form id="studrecord">
+      Student ID:<input type="text" id="stdid" /> <br />
+      Student Name:<input type="text" id="stdname" /><br />
+      Student Age:<input type="text" id="stdage" /><br />
+      <button>Submit The Student Record</button>
+    </form>
+    <!--To display the student records and display the error message-->
+    <h2>Student Records</h2>
+    <div id="error" class="error"></div>
+    <!--ol is used to display appended student list-->
+    <ol id="studentList"></ol>
+    <script src="studentrecordmang.js"></script>
+  </body>
+</html>
